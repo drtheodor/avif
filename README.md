@@ -1,4 +1,5 @@
-# [avif.now](https://avif.now)
+# [avif](https://theo.is-a.dev/avif)
+fork of avif.now
 
 ## build
 
