@@ -1,31 +1,27 @@
 {
   "name": "avifnow",
+  "private": true,
   "type": "module",
-  "version": "0.0.1",
   "engines": {
     "node": ">=22.12.0"
   },
   "scripts": {
     "dev": "astro dev",
-    "build": "astro sync && wrangler types && biome check && svelte-check && astro check && astro build",
+    "build": "biome check && astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
     "fmt": "biome check --write"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
-    "@astrojs/svelte": "^9.1.6",
+    "@ffmpeg/core": "^0.12.10",
+    "@ffmpeg/ffmpeg": "^0.12.15",
     "astro": "^7.4.13",
-    "libav.js": "github:Yahweasel/libav.js#v6.11.9.0.2",
-    "modern-normalize": "^3.0.1",
-    "svelte": "^5.59.2",
-    "typescript": "^6.0.3",
-    "wrangler": "^4.169.1"
+    "mediabunny": "^1.66.5",
+    "modern-normalize": "^3.0.1"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@biomejs/biome": "2.6.9",
-    "@types/node": "^26.6.11",
-    "svelte-check": "^4.7.8"
+    "typescript": "^7.0.2"
   }
 }

@@ -3,6 +3,6 @@
   "include": [".astro/types.d.ts", "**/*"],
   "exclude": ["dist"],
   "compilerOptions": {
-    "lib": ["esnext", "esnext.temporal", "dom", "dom.iterable"]
+    "lib": ["ESNext", "DOM", "DOM.Iterable", "Webworker"]
   }
 }
