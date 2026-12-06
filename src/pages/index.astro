@@ -1,5 +1,12 @@
 ---
 import "modern-normalize/modern-normalize.css";
+
+import { Image } from "astro:assets";
+
+import ImageGifDelay from "../assets/gif_delay_as_avif.avif";
+import ImageSlowUpload from "../assets/slow_upload.avif";
+import ImageOg from "../assets/og_crf25.avif";
+import ImageFromGif from "../assets/avif_from_gif.avif";
 ---
 
 <html lang="en">
@@ -20,10 +27,7 @@ import "modern-normalize/modern-normalize.css";
             property="og:description"
             content="Say NO to muddy laggy GIFs! Convert your video clips to AVIF online."
         />
-        <meta
-            property="og:image"
-            content="https://theo.is-a.dev/avif/og_crf25.avif"
-        />
+        <meta property="og:image" content={ImageOg.src} />
         <meta property="og:image:width" content="1200" />
         <meta property="og:image:height" content="630" />
         <meta property="og:image:type" content="image/avif" />
@@ -37,10 +41,7 @@ import "modern-normalize/modern-normalize.css";
             name="twitter:description"
             content="Say NO to muddy laggy GIFs! Convert your video clips to AVIF online."
         />
-        <meta
-            name="twitter:image"
-            content="https://theo.is-a.dev/avif/og_crf25.avif"
-        />
+        <meta name="twitter:image" content={ImageOg.src} />
     </head>
     <body>
         <header>
@@ -150,7 +151,7 @@ import "modern-normalize/modern-normalize.css";
                 </div>
                 <p id="output-info" class="muted"></p>
                 <a id="download" class="download-button" hidden>
-                    Download final AVIF
+                    Download
                 </a>
             </div>
         </section>
@@ -159,32 +160,30 @@ import "modern-normalize/modern-normalize.css";
             <div class="slight-restrict-width features-grid">
                 <article>
                     <h2>Tired of muddy colors?</h2>
-                    <img
-                        width="320"
-                        height="180"
-                        src={import.meta.env.BASE_URL + "/avif_from_gif.avif"}
+                    <Image
+                        width={320}
+                        height={180}
+                        src={ImageFromGif}
                         alt="A clip of Final Fantasy XIV with extreme color banding (converted from GIF)"
                     />
                 </article>
 
                 <article>
                     <h2>Tired of laggy frames?</h2>
-                    <img
-                        width="320"
-                        height="180"
-                        src={
-                            import.meta.env.BASE_URL + "/gif_delay_as_avif.avif"
-                        }
+                    <Image
+                        width={320}
+                        height={180}
+                        src={ImageGifDelay}
                         alt="A clip of Saul Goodman at 8.33 FPS (a common GIF framerate)"
                     />
                 </article>
 
                 <article>
                     <h2>Tired of huge uploads?</h2>
-                    <img
-                        width="320"
-                        height="180"
-                        src={import.meta.env.BASE_URL + "/slow_upload.avif"}
+                    <Image
+                        width={320}
+                        height={180}
+                        src={ImageSlowUpload}
                         alt="A clip of uploading a GIF to Discord, the GIF is 13 megabytes"
                     />
                 </article>
@@ -200,10 +199,10 @@ import "modern-normalize/modern-normalize.css";
                 </div>
             </div>
             <div class="slight-restrict-width">
-                <img
-                    width="600"
-                    height="315"
-                    src={import.meta.env.BASE_URL + "/og_crf25.avif"}
+                <Image
+                    width={600}
+                    height={315}
+                    src={ImageOg}
                     alt="Animated rainbow text top left, a rainbow bar to the right, and the AVIF logo in the bottom center. The text reads: Truecolor. 60 FPS."
                 />
             </div>
@@ -345,6 +344,4 @@ import "modern-normalize/modern-normalize.css";
     }
 </style>
 
-<script>
-    import "../scripts/app";
-</script>
+<script src="../scripts/app"></script>
