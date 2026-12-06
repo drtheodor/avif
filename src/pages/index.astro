@@ -162,7 +162,7 @@ import "modern-normalize/modern-normalize.css";
                     <img
                         width="320"
                         height="180"
-                        src="/avif_from_gif.avif"
+                        src={import.meta.env.BASE_URL + "/avif_from_gif.avif"}
                         alt="A clip of Final Fantasy XIV with extreme color banding (converted from GIF)"
                     />
                 </article>
@@ -172,7 +172,9 @@ import "modern-normalize/modern-normalize.css";
                     <img
                         width="320"
                         height="180"
-                        src="/gif_delay_as_avif.avif"
+                        src={
+                            import.meta.env.BASE_URL + "/gif_delay_as_avif.avif"
+                        }
                         alt="A clip of Saul Goodman at 8.33 FPS (a common GIF framerate)"
                     />
                 </article>
@@ -182,7 +184,7 @@ import "modern-normalize/modern-normalize.css";
                     <img
                         width="320"
                         height="180"
-                        src="/slow_upload.avif"
+                        src={import.meta.env.BASE_URL + "/slow_upload.avif"}
                         alt="A clip of uploading a GIF to Discord, the GIF is 13 megabytes"
                     />
                 </article>
@@ -201,7 +203,7 @@ import "modern-normalize/modern-normalize.css";
                 <img
                     width="600"
                     height="315"
-                    src="/og_crf25.avif"
+                    src={import.meta.env.BASE_URL + "/og_crf25.avif"}
                     alt="Animated rainbow text top left, a rainbow bar to the right, and the AVIF logo in the bottom center. The text reads: Truecolor. 60 FPS."
                 />
             </div>
