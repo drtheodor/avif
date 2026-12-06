@@ -51,10 +51,7 @@ jobs:
         run: pnpm i
       - name: Build with Astro
         run: |
-          echo "Origin: ${{ steps.pages.outputs.origin }}"
-          echo "Base: ${{ steps.pages.outputs.base_path }}"
-
-          pnpm run astro -- build \
+          pnpm astro build \
             --site "${{ steps.pages.outputs.origin }}" \
             --base "${{ steps.pages.outputs.base_path }}"
       - name: Upload artifact
